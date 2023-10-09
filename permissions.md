@@ -7,6 +7,7 @@
   * ezauctions.auction.disable: Disable command
   * ezauctions.auction.reload: Reload command
   * ezauctions.updatemessage: Receive a message if there is an update available (option to disable in config)
+  * ezauctions.auction.update: Update command
 * ezauctions.player
   * ezauctions.auction: Allows for the base /auction command
   * ezauctions.auction.start: Start command
