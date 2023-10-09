@@ -11,6 +11,7 @@
 * /auction info : Get information about the current aution
   * Aliases: i
 * /auction reload : Reload the config.yml and messages.properties
+* /auction update : Checks for updates to the plugin and downloads them
 * /auction remove : Remove your auction from the queue
   * Aliases: r
 * /auction scoreboard : Ignore auction scoreboard
